@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    .swiper {
+        margin-top: 50px;
+      width: 40%;
+      height: 40%;
+      border-radius: 10px;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 550px;
+    column-gap: 100px;
+}
+.banner img{
+    width: 600px;
+    border-radius: 10px;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    row-gap: 30px;
+    flex-wrap: wrap;
+}
+.content .heading{
+    font-size: 30px;
+}
+.content span{
+    font-weight: bolder;
+}
+.content div p{
+    font-size: 18px;
+}
+.content button{
+    padding: 15px 35px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 10px;
+    border: none;
+    font-size: 18px;
+}
+.information{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    row-gap: 30px;
+}
+.information h1{
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.information p{
+    color: gray;
+    font-size: 20px;
+    text-align: center;
+}
+.information button{
+    padding: 15px 35px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+.cardSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+}
+.cards{
+    display: flex;
+    justify-content: space-around;
+    align-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1400px;
+    row-gap: 30px;
+}
+.card{
+    width: 300px;
+    height: max-content;
+}
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+.description{
+    font-size: 20px;
+}
+.price{
+    font-size: 18px;
+}
+.btn{
+    padding: 10px 20px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 8px;
+    margin-top: 10px;
+    outline: none;
+}

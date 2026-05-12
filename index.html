@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+     <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="navfoot.css" />
+  </head>
+  <body>
+    <header id="header">
+      <p>Free US shipping on orders $50+</p>
+    </header>
+    <nav id="navbar">
+      <div class="logo">
+        <img src="Images/Lisa_nail_art_-_logo.png" alt="" />
+      </div>
+      <div>
+        <ul class="links">
+          <li><a href="">Home</a></li>
+          <li><a href="">All Products</a></li>
+          <li><a href="">By Occassion</a></li>
+          <li><a href="">By Style</a></li>
+          <li><a href="">Contact</a></li>
+        </ul>
+      </div>
+      <div class="icons">
+        <span>United States | USD $</span>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-regular fa-user"></i>
+        <i class="fa-regular fa-bag-shopping"></i>
+      </div>
+    </nav>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="Images/1_953875ba-676f-4607-a1b8-9e6cc23d67e0.jpg" alt="">
+        </div>
+        <div class="swiper-slide">
+          <img src="Images/3D_Blue_Flower_Press_On_Nails.jpg" alt="">
+        </div>
+        <div class="swiper-slide">
+          <img src="Images/3D_Fruit_Bug_Gel_Press-On_Nails.jpg" alt="">
+        </div>
+        <div class="swiper-slide">
+          <img src="Images/Blue_Floral_Snake_Nail_Art_Set_-_Elegant_Press-On_Nails_with_Pearl_Accents.jpg" alt="">
+        </div>
+        <div class="swiper-slide">
+          <img src="Images/Breakfast_Brunch_Inspired_Press_On_Nails.jpg" alt="">
+        </div>
+        <div class="swiper-slide">
+          <img src="Images/Cartoon_Fish_Press_On_Nails_Set_Colorful_Design.jpg" alt="">
+        </div>
+      </div>
+    </div>
+    <main class="main">
+      <div class="banner">
+        <img src="Images/Lisa_nail_art_-_baner.jpg" alt="" />
+      </div>
+      <div class="content">
+        <p class="heading">Luxury 3D <span>Press On Nails</span></p>
+        <div>
+          <p>✨ Unique design crafted for perfection</p>
+          <p>🌼 Salon quality, made just for you</p>
+          <p>🌈 Worldwide Shipping</p>
+        </div>
+        <button>SHOP NOW</button>
+      </div>
+    </main>
+    <section class="information">
+        <h1>Custom Press-On Nails Designed Just for You</h1>
+        <p>A perfect set of press-on nails tailored to your unique style. Choose your shape, length, colors, and design <br> each set is handcrafted with care to bring your idea to life.</p>
+        <button>Order Now</button>
+    </section>
+    <div class="cardSection">
+        <p>Best Seller</p>
+        <div class="cards" id="cards">
+            
+        </div>
+    </div>
+  </body>
+  <script src="cards.js"></script>
+   <!-- Swiper JS -->
+   <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+   <!-- Initialize Swiper -->
+   <script>
+     var swiper = new Swiper(".mySwiper", {
+       spaceBetween: 30,
+       centeredSlides: true,
+       autoplay: {
+         delay: 3000,
+         disableOnInteraction: false,
+       },
+     });
+   </script>
+</html>

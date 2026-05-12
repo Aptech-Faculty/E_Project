@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#header p{
+    text-align: center;
+    padding: 10px 0px;
+}
+#navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+    column-gap: 30px;
+    padding: 30px;
+}
+.logo img{
+    width: 250px;
+}
+.links{
+    display: flex;
+    list-style-type: none;
+    column-gap: 15px;
+    padding-right: 100px;
+}
+.links li a{
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.icons span{
+    font-size: 20px;
+    padding-right: 20px;
+}
+.icons i{
+    font-size: 25px;
+}
